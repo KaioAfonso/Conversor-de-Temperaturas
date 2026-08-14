@@ -1,0 +1,11 @@
+D:\DS\App ds\Conversor\Conversor\bin\Debug\Conversor.exe.config
+D:\DS\App ds\Conversor\Conversor\bin\Debug\Conversor.exe
+D:\DS\App ds\Conversor\Conversor\bin\Debug\Conversor.pdb
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.csproj.AssemblyReference.cache
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.csproj.SuggestedBindingRedirects.cache
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.Form1.resources
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.Properties.Resources.resources
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.csproj.GenerateResource.cache
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.csproj.CoreCompileInputs.cache
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.exe
+D:\DS\App ds\Conversor\Conversor\obj\Debug\Conversor.pdb
